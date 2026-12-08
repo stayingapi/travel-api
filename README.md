@@ -8,7 +8,7 @@ Every other option covers half the map — hotels-only (LiteAPI, Hotelbeds) or s
 
 This repository is a resource hub for the modern **Travel API**: REST endpoints, working code samples in six languages, and recipes you can copy in under five minutes. It is not a maintained SDK (the official typed client is [`@stayingapi/sdk`](https://stayingapi.com/docs/sdk)) — it is a curated set of examples and references that match the machine contract at [openapi.json](https://api.stayingapi.com/openapi.json). Every response is the same unified schema across Airbnb, Booking.com, Vrbo and Google Hotels, so one integration covers them all.
 
-`99.9% uptime SLA` · `Failed calls cost 0 credits` · `Native MCP for AI agents` · `One unified schema`
+`Public status page` · `Failed calls cost 0 credits` · `Native MCP for AI agents` · `One unified schema`
 
 ---
 
@@ -90,7 +90,7 @@ Yes — that’s the whole point. Most options cover only one half: hotel APIs (
 
 ### Which platforms are live today?
 
-Airbnb, Booking.com, Vrbo, and Google Hotels are live now. Expedia, Hotels.com, and TripAdvisor are on the roadmap via the same unified schema — we state coverage honestly rather than claiming platforms before they ship.
+Airbnb, Booking.com, Vrbo, and Google Hotels are live now. Expedia, Hotels.com, and TripAdvisor are planned via the same unified schema; we state coverage honestly rather than claiming platforms before they ship.
 
 ### How do I get accommodation data in Python?
 
