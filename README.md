@@ -18,7 +18,7 @@ Search live Accommodation stays with one HTTPS call — a bearer token, no SDK, 
 
 ```bash
 curl -s "https://api.stayingapi.com/v1/search" \
-  -G --data-urlencode "location=Split, HR" \
+  -G --data-urlencode "location=Split, Croatia" \
   --data-urlencode "platforms=airbnb" \
   --data-urlencode "limit=5" \
   -H "Authorization: Bearer $STAYINGAPI_KEY" \
@@ -38,7 +38,7 @@ The Accommodation data surface maps to these REST endpoints — each one HTTPS c
 - **Price compare** — `GET /v1/price-compare` — Cross-OTA price comparison for one property — the flagship endpoint.
 - **Availability** — `GET /v1/availability` — Day-by-day availability for a known listing over a date window.
 - **Listing** — `GET /v1/listing/{platform}/{id}` — Full listing detail — amenities, photos, host, and optional live price.
-- **Reviews** — `GET /v1/reviews` — Normalized, paginated reviews for one listing.
+- **Reviews** — `GET /v1/reviews` — Normalized reviews for one listing.
 - **Account** — `GET /v1/account` — Check your plan, credit balance and rate limit — programmatically.
 
 Full machine contract: [openapi.json](https://api.stayingapi.com/openapi.json). Per-endpoint references: [`endpoints/`](endpoints/).
@@ -94,7 +94,7 @@ Airbnb, Booking.com, Vrbo, and Google Hotels are live now. Expedia, Hotels.com, 
 
 ### How do I get accommodation data in Python?
 
-Call GET /v1/search with requests, or use the SDK — see the Python sample above. Pass a location, dates, occupancy, and a comma-separated platforms list; you get back normalized JSON with price, rating, amenities, and host info for every platform in one array.
+Call GET /v1/search with requests, or use the SDK (see the Python sample above). Pass a location, dates, occupancy, and a comma-separated platforms list; you get back normalized JSON with price and rating for every platform in one array. Airbnb and Vrbo search results may not include amenities or host (Airbnb also leaves out bedrooms); /v1/listing has the full details.
 
 ---
 
