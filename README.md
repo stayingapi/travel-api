@@ -50,7 +50,7 @@ Full machine contract: [openapi.json](https://api.stayingapi.com/openapi.json). 
 ## What you can build
 
 - **Cross-vertical travel search** — Let users search hotels and short-term rentals side-by-side for the same destination and dates — one call, one schema, ranked together.
-- **Cross-OTA rate shopping** — Show the cheapest rate for a property across every OTA with /v1/price-compare — hotels and rentals alike — with computed min/median.
+- **Cross-OTA rate shopping** — Show the cheapest rate among a property’s OTA offers with /v1/price-compare (hotels and rentals alike), with computed min/median.
 - **Market & investment intelligence** — Pull live rates and availability across both verticals to underwrite a market or benchmark a portfolio against the full competitive set.
 - **Hotelier & host competitive pricing** — Benchmark a property against comparable hotels and rentals for the same dates and feed a pricing engine that doesn’t guess.
 - **Availability & price-drop monitoring** — Poll /v1/availability or /v1/price-compare and fire a Slack, email, or Telegram alert on a change — shippable from /workflows in minutes.
