@@ -94,7 +94,7 @@ Airbnb, Booking.com, Vrbo, and Google Hotels are live now. Expedia, Hotels.com, 
 
 ### How do I get accommodation data in Python?
 
-Call GET /v1/search with requests, or use the SDK (see the Python sample above). Pass a location, dates, occupancy, and a comma-separated platforms list; you get back normalized JSON with price and rating for every platform in one array. Airbnb and Vrbo search results may not include amenities or host (Airbnb also leaves out bedrooms); /v1/listing has the full details.
+Call GET /v1/search with requests, or use the SDK (see the Python sample above). Pass a location, dates, occupancy, and a comma-separated platforms list; you get back normalized JSON with prices from every platform in one array, plus the guest rating where the platform provides one. Airbnb and Vrbo search results may not include amenities or host (Airbnb also leaves out bedrooms), and live Vrbo search results have no guest rating; /v1/listing has more detail, though a Vrbo amenities list can be empty.
 
 ---
 
