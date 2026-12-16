@@ -2,6 +2,8 @@
 
 # Travel API — search, availability & price data in one schema (2026)
 
+StayingAPI is a hotel and vacation rental data API for apps and AI agents.
+
 **[Get a free API key →](https://stayingapi.com/signup)** — free tier, no credit card.
 
 Every other option covers half the map — hotels-only (LiteAPI, Hotelbeds) or short-term-rental-only (AirDNA, AirROI). StayingAPI returns live search, availability, and price for hotels and short-term rentals alike — Airbnb, Booking.com, Vrbo, and Google Hotels — in one unified schema.
